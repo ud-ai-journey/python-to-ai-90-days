@@ -7,6 +7,7 @@ Each PDF has one page of notes, about 18 minutes of practice, interview question
 | Day | Topic | Notes and homework | Read online | Reel |
 |---|---|---|---|---|
 | 1 | How does a computer remember your name? (variables, strings, print) | [PDF](day-01/python-day-01-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/python-for-beginners-day-1-how-does-a-computer-remember-your-name-cc18ab0aa010) | [Watch](https://www.instagram.com/reel/DhXA4-5k4Zr/) |
+| 2 | Why does Python think 5 + 5 is 55? (input, types, maths) | [PDF](day-02/python-day-02-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/python-for-beginners-day-2-why-does-python-think-5-5-is-55-3acab154b89c) | [Watch](https://www.instagram.com/reel/DhZmu5tAaPQ/) |
 
 ## How to use this
 
