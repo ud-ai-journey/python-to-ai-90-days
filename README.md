@@ -11,6 +11,7 @@ Each PDF has one page of notes, about 18 minutes of practice, interview question
 | 3 | Why did Python say no to 18? (if, else, comparisons) | [PDF](day-03/python-day-03-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/python-for-beginners-day-3-why-did-python-say-no-to-18-95d5369eb9f0) | [Watch](https://www.instagram.com/reel/DhcLkhRic3b/) |
 | 4 | How do you write it 100 times in 2 lines? (for, while, range) | [PDF](day-04/python-day-04-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/python-for-beginners-day-4-how-do-you-write-it-100-times-in-2-lines-1536d40dec22) | [Watch](https://www.instagram.com/reel/DhewVkQlLmF/) |
 | 5 | How does your phone find 1 contact in a second? (lists, dictionaries, tuples, sets) | [PDF](day-05/python-day-05-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/b78eed0583c9) | [Watch](https://www.instagram.com/reel/DhhVIgJDH2u/) |
+| 6 | How do you make your own Python command? (functions, def, return) | [PDF](day-06/python-day-06-notes-and-homework.pdf) | Soon | [Watch](https://www.instagram.com/reel/Dhj59RcjRUv/) |
 
 ## How to use this
 
