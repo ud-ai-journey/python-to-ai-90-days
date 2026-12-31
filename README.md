@@ -12,6 +12,7 @@ Each PDF has one page of notes, about 18 minutes of practice, interview question
 | 4 | How do you write it 100 times in 2 lines? (for, while, range) | [PDF](day-04/python-day-04-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/python-for-beginners-day-4-how-do-you-write-it-100-times-in-2-lines-1536d40dec22) | [Watch](https://www.instagram.com/reel/DhewVkQlLmF/) |
 | 5 | How does your phone find 1 contact in a second? (lists, dictionaries, tuples, sets) | [PDF](day-05/python-day-05-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/b78eed0583c9) | [Watch](https://www.instagram.com/reel/DhhVIgJDH2u/) |
 | 6 | How do you make your own Python command? (functions, def, return) | [PDF](day-06/python-day-06-notes-and-homework.pdf) | Soon | [Watch](https://www.instagram.com/reel/Dhj59RcjRUv/) |
+| 7 | Why does your program forget everything? (files, try and except, import) | [PDF](day-07/python-day-07-notes-and-homework.pdf) | Soon | [Watch](https://www.instagram.com/reel/DhmeufAAj7I/) |
 
 ## How to use this
 
