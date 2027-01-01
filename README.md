@@ -13,7 +13,7 @@ Each PDF has one page of notes, about 18 minutes of practice, interview question
 | 5 | How does your phone find 1 contact in a second? (lists, dictionaries, tuples, sets) | [PDF](day-05/python-day-05-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/b78eed0583c9) | [Watch](https://www.instagram.com/reel/DhhVIgJDH2u/) |
 | 6 | How do you make your own Python command? (functions, def, return) | [PDF](day-06/python-day-06-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/9c037509cc77) | [Watch](https://www.instagram.com/reel/Dhj59RcjRUv/) |
 | 7 | Why does your program forget everything? (files, try and except, import) | [PDF](day-07/python-day-07-notes-and-homework.pdf) | [Medium](https://medium.com/@ud.ai.kumar.dev/15bff6860cb1) | [Watch](https://www.instagram.com/reel/DhmeufAAj7I/) |
-| 8 | Can Python guess 1 to 100 in 7 tries? (your first game, everything from week 1) | [PDF](day-08/python-day-08-notes-and-homework.pdf), [game code](day-08/guess_the_number.py) | Coming today | [Watch](https://www.instagram.com/reel/DhpDmfjGret/) |
+| 8 | Can Python guess 1 to 100 in 7 tries? (your first game, everything from week 1) | [PDF](day-08/python-day-08-notes-and-homework.pdf), [game code](day-08/guess_the_number.py) | [Medium](https://medium.com/@ud.ai.kumar.dev/bfad17272daf) | [Watch](https://www.instagram.com/reel/DhpDmfjGret/) |
 
 ## How to use this
 
